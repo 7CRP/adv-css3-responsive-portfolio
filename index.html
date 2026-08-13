@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive accessible portfolio using CSS Grid, Flexbox, CSS variables and modern responsive design.">
+  <title>Poshitha C.R. | Responsive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Poshitha<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">CSE (ISE) Student • Web Developer</p>
+        <h1>Building clean, accessible & responsive web experiences.</h1>
+        <p class="hero-text">
+          I create semantic, user-friendly websites with modern HTML5 and CSS3,
+          focusing on accessibility, responsive layouts and polished interfaces.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Portfolio highlights">
+        <div class="profile-placeholder">PCR</div>
+        <h2>Responsive by Design</h2>
+        <p>Grid + Flexbox + mobile-first media queries</p>
+      </aside>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">01 — About</p>
+        <h2>Turning ideas into usable interfaces.</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          I am a Computer Science (Information Science) student interested in
+          frontend development and practical technology projects. This portfolio
+          demonstrates a modern CSS3 architecture with semantic HTML, responsive
+          layouts, reusable variables and an accessible light/dark theme.
+        </p>
+        <ul class="feature-list">
+          <li>Semantic and accessible HTML structure</li>
+          <li>CSS Grid for two-dimensional layouts</li>
+          <li>Flexbox for component alignment</li>
+          <li>Mobile-first responsive design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 — Skills</p>
+          <h2>Tools I use</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span>01</span><h3>HTML5</h3><p>Semantic, accessible page structure.</p></article>
+          <article class="skill-card"><span>02</span><h3>CSS3</h3><p>Grid, Flexbox, variables, transitions and media queries.</p></article>
+          <article class="skill-card"><span>03</span><h3>JavaScript</h3><p>Interactive UI behaviour and DOM manipulation.</p></article>
+          <article class="skill-card"><span>04</span><h3>GitHub</h3><p>Version control and project deployment.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">03 — Projects</p>
+        <h2>Selected work</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-number">01</div>
+          <div>
+            <h3>Accessible Portfolio</h3>
+            <p>A semantic portfolio focused on keyboard-friendly navigation, readable typography and responsive layouts.</p>
+            <div class="tags"><span>HTML5</span><span>CSS3</span><span>A11y</span></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <h3>Responsive Dashboard</h3>
+          <p>A dashboard layout using CSS Grid and Flexbox that adapts across desktop, tablet and mobile.</p>
+          <div class="tags"><span>Grid</span><span>Flexbox</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">03</div>
+          <h3>Student Web App</h3>
+          <p>A clean interface concept for organising student information and tasks.</p>
+          <div class="tags"><span>UI</span><span>JavaScript</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact">
+        <div>
+          <p class="eyebrow">04 — Contact</p>
+          <h2>Let's build something useful.</h2>
+          <p>Have a project, idea or opportunity? Get in touch.</p>
+        </div>
+        <a class="btn primary" href="mailto:poshithacr.24is@saividya.ac.in">Email Me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Poshitha C.R. • Built with semantic HTML & modern CSS3</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById("themeToggle");
+    toggle.addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      const isDark = document.documentElement.classList.contains("dark");
+      toggle.textContent = isDark ? "☀️" : "🌙";
+      toggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    });
+  </script>
+</body>
+</html>
